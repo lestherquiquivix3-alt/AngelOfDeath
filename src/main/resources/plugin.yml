@@ -1,0 +1,17 @@
+name: AngelOfDeath
+version: 1.0.0
+main: dev.altar.angelofdeath.AngelOfDeathPlugin
+api-version: '1.21'
+description: Altar SMP style legendary scythe - The Angel Of Death
+commands:
+  angelofdeath:
+    description: Manage The Angel Of Death weapon and config
+    aliases: [aod]
+    usage: /aod <give|menu|set|resetcooldown|reload>
+permissions:
+  angelofdeath.admin:
+    description: Admin access to AngelOfDeath commands and config GUI
+    default: op
+  angelofdeath.use:
+    description: Allows using The Angel Of Death abilities
+    default: true
