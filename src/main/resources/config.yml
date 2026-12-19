@@ -1,0 +1,31 @@
+permissions:
+  admin: "angelofdeath.admin"
+  use: "angelofdeath.use"
+
+weapon:
+  aura-particles: true
+
+rules:
+  ignore-teammates: true
+  ignore-creative: false
+  use-blackout-font-when-pack-loaded: true
+
+abilities:
+  final-hour:
+    cooldown-seconds: 60
+    damage-hearts: 3.0
+    hits: 3
+    hit-interval-ticks: 40
+    blackout-ticks: 20
+    radius: 12.0
+  soul-sever:
+    cooldown-seconds: 45
+    damage-hearts: 4.0
+    duration-ticks: 60
+    radius: 8.0
+    reaper-scale: 1.28
+  passive:
+    hits-required: 6
+    bonus-damage-hearts: 3.0
+    wither-level: 2
+    wither-duration-seconds: 4
